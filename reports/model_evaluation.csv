@@ -1,0 +1,3 @@
+,MAE,RMSE,MAPE (%)
+Naive Baseline,50523.14,57592.45,14.41
+Holt Linear Trend,59381.34,67547.96,16.95
